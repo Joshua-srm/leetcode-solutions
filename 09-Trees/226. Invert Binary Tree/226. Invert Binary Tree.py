@@ -1,0 +1,1 @@
+            node = queue.popleft()            node.left, node.right = node.right, node.left            if node.left:                queue.append(node.left)        while queue:        queue = deque([root])            return None        if not root:            def invertTree(self, root):class Solution(object):
